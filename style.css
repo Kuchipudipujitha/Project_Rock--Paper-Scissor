@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkslategray;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+}
+
+header > h1 {
+    color: darkslategrey;
+    text-align: center;
+    font-family: Asap, sans-serif;
+}
+
+.score-board {
+    margin: 20px auto;
+    border: 3px solid white;
+    border-radius: 8px;
+    text-align: center;
+    width: 400px;
+    color: azure;
+    font-size: 46px;
+    position: relative;
+}
+
+.badge {
+    background: crimson;
+    color: white;
+    font-size: 14px;
+    padding: 2px 10px;
+    font-family: Assap, sans-serif;
+}
+
+#user-label {
+    position: absolute;
+    top: 30px;
+    left: -25px;
+}
+
+#computer-label {
+    position: absolute;
+    top: 30px;
+    right: -30px;
+}
+
+.results {
+    font-size: 40px;
+    color: azure;
+}
+
+.results > p {
+    text-align: center;
+    font-weight: bold;
+    font-family: Asap, sans-serif;
+}
+
+.choiceset {
+    margin: 50px 0;
+    text-align: center;
+    display: inline-block;
+    padding-top: 10px;
+}
+
+.choices {
+    border: 3px solid cornsilk;
+    border-radius: 50%;
+    margin: 0 20px;
+    margin-top: 20px;
+    width: 18%;
+    padding: 10px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.image {
+    width: 100%;
+}
+
+.choices:hover {
+    cursor: pointer;
+    background: yellowgreen;
+}
+
+#action {
+  text-align: center;  
+  color: azure;
+  font-family: Asap, sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 20px;
+}
